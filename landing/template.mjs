@@ -48,6 +48,7 @@ export function renderPage(c) {
 <meta name="format-detection" content="telephone=no">
 <title>${esc(c.title)}</title>
 <meta name="description" content="${esc(c.description)}">
+<link rel="icon" type="image/png" href="/images/handymanlogo_d9f89eaa.png">
 <link rel="preload" href="/fonts/khand-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/landing/landing.css">
