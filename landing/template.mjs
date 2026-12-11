@@ -48,6 +48,8 @@ export function renderPage(c) {
 <meta name="format-detection" content="telephone=no">
 <title>${esc(c.title)}</title>
 <meta name="description" content="${esc(c.description)}">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/fonts/khand-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/landing/landing.css">
