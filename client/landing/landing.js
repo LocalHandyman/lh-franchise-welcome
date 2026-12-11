@@ -70,7 +70,7 @@ if (form) {
         const res = await fetch(LP.formEndpoint, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) });
         if (!res.ok) throw new Error(String(res.status));
       }
-      push("form_submit"); // the event Andy's Google Ads form conversion fires on (GTM-T9WX9TV3)
+      push("callback_submit");
       done();
     } catch {
       button.disabled = false;
