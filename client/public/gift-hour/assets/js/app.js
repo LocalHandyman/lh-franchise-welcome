@@ -136,6 +136,11 @@
         timezone: C.TIMEZONE || "America/Vancouver"
       };
       dataFields.forEach(function (k) { payload[k] = store[k] || ""; });
+      /* The hub intake reads name, phone, page_id, city and landing_url (plus gclid and utm_*). */
+      payload.name = payload.first_name;
+      payload.page_id = "holiday-gift-hour-" + variant;
+      payload.city = payload.town;
+      payload.landing_url = payload.page_url;
       var done = function () {
         if (!leadFired) { leadFired = true; try { sessionStorage.setItem("gh_lead_fired", "1"); } catch (e) {} track("lead", eventId); }
         [].forEach.call(document.querySelectorAll("form.cbform"), function (f) {

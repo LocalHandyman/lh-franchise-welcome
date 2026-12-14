@@ -10,9 +10,9 @@ window.GH_CONFIG = {
      Currently showing the Fraser Valley line (604) 200-6908 so the mockup is complete. */
   PHONE_PLACEHOLDER: { display: "(604) 200-6908", tel: "+16042006908" },
 
-  /* Lead webhook. Posts JSON (see HANDOFF.md, "Form payload"). While this still says
-     PLACEHOLDER the form runs in demo mode: nothing is sent, the thank-you state shows. */
-  WEBHOOK_URL: "WEBHOOK_URL_PLACEHOLDER",
+  /* Lead webhook: the Revenue Center hub's callback queue for Fraser Valley (location 49), the same intake the
+     FV landing pages use. Set to a PLACEHOLDER value to run in demo mode (nothing is sent, the thank-you state shows). */
+  WEBHOOK_URL: "https://hub.localhandyman.com/api/intake/web-form?location=49",
 
   /* Tracking IDs (Matthew holds the Meta pixel and Google tag). No IDs are invented. */
   META_PIXEL_ID:        "META_PIXEL_ID_PLACEHOLDER",
