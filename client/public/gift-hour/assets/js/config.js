@@ -38,5 +38,5 @@ window.GH_CONFIG = {
   },
 
   /* Offer window shown in copy (change here AND in the HTML copy if it moves). */
-  SHOW_PENDING_MARKERS: true   // true: yellow "PENDING COLIN" tags show. Set false to launch.
+  SHOW_PENDING_MARKERS: false  // true: yellow "PENDING COLIN" tags show. Set false to launch.
 };
