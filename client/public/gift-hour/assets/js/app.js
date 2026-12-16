@@ -6,7 +6,7 @@
   var isPH = function (v) { return !v || String(v).indexOf("PLACEHOLDER") > -1; };
 
   /* ---------- phone number (one-line swap in config.js) ---------- */
-  var ph = C.PHONE_PLACEHOLDER || { display: "(604) 200-6908", tel: "+16042006908" };
+  var ph = C.PHONE_PLACEHOLDER || { display: "(778) 771-2593", tel: "+17787712593" };
   [].forEach.call(document.querySelectorAll("[data-phone-text]"), function (el) { el.textContent = ph.display; });
   [].forEach.call(document.querySelectorAll("[data-phone-href]"), function (el) { el.setAttribute("href", "tel:" + ph.tel); });
 

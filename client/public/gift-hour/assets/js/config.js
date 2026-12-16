@@ -5,10 +5,9 @@
    ========================================================================== */
 window.GH_CONFIG = {
 
-  /* PHONE_PLACEHOLDER: replace with the dedicated Fraser Valley paid-media line
-     (the call center is getting a tracking number for this offer; not known yet).
-     Currently showing the Fraser Valley line (604) 200-6908 so the mockup is complete. */
-  PHONE_PLACEHOLDER: { display: "(604) 200-6908", tel: "+16042006908" },
+  /* The dedicated Gift Hour line (Aircall "Fraser Valley - Gift Hour", bought 12-15): it rings the
+     Revenue Center reps directly and keeps these calls apart from Google Ads. */
+  PHONE_PLACEHOLDER: { display: "(778) 771-2593", tel: "+17787712593" },
 
   /* Lead webhook: the Revenue Center hub's callback queue for Fraser Valley (location 49), the same intake the
      FV landing pages use. Set to a PLACEHOLDER value to run in demo mode (nothing is sent, the thank-you state shows). */
