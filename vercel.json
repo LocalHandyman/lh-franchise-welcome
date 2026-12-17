@@ -5,6 +5,7 @@
   "routes": [
     { "src": "/ignite/?", "dest": "/ignite/index.html", "headers": { "X-Robots-Tag": "noindex, follow" } },
     { "src": "/fraser-valley/(drywall-repair|painting|home-repairs)/?", "dest": "/fraser-valley/$1/index.html", "headers": { "X-Robots-Tag": "noindex, nofollow" } },
+    { "src": "/(white-rock|white-rock-after-hours|langley|langley-after-hours)/?", "dest": "/gift-hour/$1.html", "headers": { "X-Robots-Tag": "noindex, follow" } },
     { "handle": "filesystem" },
     { "src": "/(.*)", "dest": "/index.html" }
   ]
