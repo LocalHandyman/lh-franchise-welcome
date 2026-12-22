@@ -5,7 +5,8 @@
   "description": "Local Handyman Franchise Recruitment Landing Page",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "node scripts/check-territory-claims.mjs && vite build",
+    "check:territory": "node scripts/check-territory-claims.mjs",
     "preview": "vite preview"
   },
   "dependencies": {

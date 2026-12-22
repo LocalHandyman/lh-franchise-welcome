@@ -136,7 +136,7 @@ const faqs = [
   { q: "What are the royalties?", a: "6%–10% royalty depending on annual revenues. This includes ongoing field support, your dedicated franchise success coach, national marketing campaigns, and access to our proprietary booking and CRM software." },
   { q: "What financing options are available?", a: "Financing options are available and will be discussed in detail on your discovery call. We want to ensure every new partner is properly capitalized for long-term success." },
   { q: "How quickly can I be operational?", a: "Most franchisees are fully operational within 60\u201390 days of signing. Our proprietary 60-day Momentum program supports franchise owners in becoming confident business operators \u2014 covering cashflow, sales, marketing, and operations." },
-  { q: "Will I have exclusive territorial rights?", a: "Yes. For the territory or territories you purchase, you have exclusive rights. Growth opportunities in adjacent territories are available as you scale." },
+  { q: "How do territories work?", a: "Territories are defined by population and geography. Available territories, exclusivity, and any adjacent-territory rights are discussed during discovery and confirmed in your franchise agreement." },
   { q: "How do I find and hire handymen?", a: "We provide comprehensive tools, training, and proven recruitment systems to help you build your team. From job posting templates to interview frameworks and onboarding checklists — our team supports you through the entire hiring process." },
   { q: "What marketing support do you provide?", a: "Focused quick-launch tactics including print, offline, web, social media, and online tools. All websites, design, SEO, copywriting, and content are managed by Local Handyman Group. We also have regular marketing calls with all franchise owners to discuss what\u2019s working." },
   { q: "What training and support programs do you offer?", a: "We offer a proprietary 60-day Momentum program that turns Franchise Owners into Business Owners and helps them fully understand all aspects of the business from Cashflow, Sales, Marketing and Operations. Plus, we have multiple training and collaboration calls each month to fully support in all areas of business." },
@@ -157,7 +157,7 @@ const whyItems = [
   { icon: Shield, title: "No Trades Experience Required", desc: "Our most successful owners come from corporate, sales, and operations backgrounds. You bring leadership. We bring the systems, training, and playbooks." },
   { icon: TrendingUp, title: "Scalable to 4 Vans", desc: "Build to four vans per territory in 12–18 months. Multiple revenue streams: residential repairs, commercial contracts, and recurring service plans." },
   { icon: DollarSign, title: "$700B+ Market, Bar on the Floor", desc: "Your competition uses paper invoices and whiteboard scheduling. Less than 1% of revenue goes to technology. The opportunity is massive." },
-  { icon: MapPin, title: "Protected Territory", desc: "Your territory is yours exclusively. Growth opportunities in adjacent territories available as you scale." },
+  { icon: MapPin, title: "Defined Territory", desc: "Your territory is defined by population and geography. Exclusivity and any adjacent-territory rights are confirmed in your franchise agreement." },
   { icon: Clock, title: "60-Day Momentum Launch", desc: "Our proprietary 60-day program supports you in becoming a confident business operator — covering cashflow, sales, marketing, and operations." },
 ];
 
@@ -479,7 +479,7 @@ export default function FranchiseLander() {
               </p>
 
               <div className="flex flex-wrap gap-4 mb-8">
-                {["$700B+ Market", "Protected Territory", "60-Day Launch", "No Trades Experience Required"].map(item => (
+                {["$700B+ Market", "Defined Territory", "60-Day Launch", "No Trades Experience Required"].map(item => (
                   <div key={item} className="flex items-center gap-2">
                     <CheckCircle aria-hidden="true" className="w-4 h-4 flex-shrink-0" style={{ color: LH_ORANGE }} />
                     <span className="text-white font-semibold text-sm" style={{ textShadow: "0 1px 4px rgba(0,0,0,0.6)" }}>{item}</span>
@@ -758,7 +758,7 @@ export default function FranchiseLander() {
                 {[
                   "Proprietary tech stack — CRM, dispatch, invoicing, and reviews automated from day one",
                   "Built by Colin Sprake — 4x bestselling author, CEO, and 110,000+ entrepreneurs trained",
-                  "Exclusive and protected territories — yours to dominate",
+                  "Defined territories — rights confirmed in your franchise agreement",
                   "Full training program — no trades experience required, operational in 60 days",
                 ].map((item) => (
                   <div key={item} className="flex items-start gap-3">
