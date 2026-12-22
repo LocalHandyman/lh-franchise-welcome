@@ -14,7 +14,7 @@ window.GH_CONFIG = {
   WEBHOOK_URL: "https://hub.localhandyman.com/api/intake/web-form?location=49",
 
   /* Tracking IDs (Matthew holds the Meta pixel and Google tag). No IDs are invented. */
-  META_PIXEL_ID:        "META_PIXEL_ID_PLACEHOLDER",
+  META_PIXEL_ID:        "368810435218024",                     // the welcome. site pixel (client/index.html)
   GA4_MEASUREMENT_ID:   "GA4_MEASUREMENT_ID_PLACEHOLDER",      // e.g. G-XXXXXXXXXX
   GOOGLE_ADS_ID:        "GOOGLE_ADS_ID_PLACEHOLDER",           // e.g. AW-XXXXXXXXXX
   GOOGLE_ADS_CALL_LABEL:"GOOGLE_ADS_CALL_LABEL_PLACEHOLDER",   // conversion label: call button click
