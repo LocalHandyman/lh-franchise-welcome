@@ -57,7 +57,7 @@ export default {
     items: [
       { q: "How much does interior painting cost?", a: "It depends on the room size, ceiling height, prep and number of coats. The estimate is free, and you get a clear price before any work starts." },
       { q: "Do I need to pick a colour first?", a: "No. Call now and we’ll talk through colours and finishes when we come out for the estimate." },
-      { q: "Do you supply the paint?", a: "[Confirm with Jason: we supply / you supply / either.]" },
+      { q: "Do you supply the paint?", a: "Yes. We can supply the paint for the project, or use paint you already have on hand. We’ll confirm the details during the estimate." },
       { q: "Will you protect my floors and furniture?", a: "Yes. We move what needs moving, cover floors and furniture, and clean up before we leave." },
       { q: "How soon can you come?", a: "We respond the same day, and most jobs are booked within 1–3 days across Langley, Abbotsford, Chilliwack and Mission." },
     ],
